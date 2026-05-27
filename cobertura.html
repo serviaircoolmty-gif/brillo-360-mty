@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cobertura — 360° Brillo MTY</title>
+  <meta name="description" content="Zona de cobertura de 360° Brillo MTY en Monterrey: San Pedro, San Nicolás, Guadalupe, Apodaca, Escobedo, Santa Catarina, Cumbres, Valle Oriente y más.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="bg-orb one"></div>
+  <div class="bg-orb two"></div>
+  <div class="grid-bg"></div>
+
+  <nav class="nav" id="navbar">
+    <div class="container"><div class="nav-inner">
+      <a href="index.html" class="nav-brand"><img class="nav-logo-img" src="assets/logo-brillo.png" alt="360 Brillo MTY"><span class="nav-logo-text">360° BRILLO <span>MTY</span></span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li><li><a href="servicios.html">Servicios</a></li><li><a href="cobertura.html">Cobertura</a></li><li><a href="contacto.html">Contacto</a></li>
+        <li><a href="https://wa.me/528182003017?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20limpieza%20de%20360%20Brillo" class="nav-cta-btn" target="_blank"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.616l4.528-1.472A11.943 11.943 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.24 0-4.326-.722-6.022-1.952l-.42-.318-2.691.875.893-2.634-.349-.443A9.957 9.957 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg>WhatsApp</a></li>
+      </ul>
+      <button class="mobile-toggle" id="mobileOpen" aria-label="Abrir menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg></button>
+    </div></div>
+  </nav>
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-close" id="mobileClose" aria-label="Cerrar menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+    <a href="index.html">Inicio</a><a href="servicios.html">Servicios</a><a href="cobertura.html">Cobertura</a><a href="contacto.html">Contacto</a>
+    <a href="https://wa.me/528182003017?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20limpieza%20de%20360%20Brillo" class="btn btn-wa" target="_blank"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.616l4.528-1.472A11.943 11.943 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.24 0-4.326-.722-6.022-1.952l-.42-.318-2.691.875.893-2.634-.349-.443A9.957 9.957 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg>WhatsApp</a>
+  </div>
+
+  <header class="page-header">
+    <div class="page-header-bg"></div>
+    <div class="container page-header-content">
+      <h1 class="reveal">Zonas de Cobertura</h1>
+      <p class="reveal reveal-d1">Respuesta inmediata en los principales municipios de la Zona Metropolitana de Monterrey.</p>
+    </div>
+  </header>
+
+  <section class="coverage-section">
+    <div class="container">
+      <div class="dashboard-layout">
+        <div class="glass-card dashboard-panel reveal">
+          <h2>Operamos en toda la ZMM</h2>
+          <p>Cobertura en las principales áreas residenciales, comerciales e industriales. Casas, departamentos, oficinas y propiedades Airbnb.</p>
+          <div class="dashboard-zones">
+            <div class="zone-item"><span class="zone-dot"></span> San Pedro Garza García</div>
+            <div class="zone-item"><span class="zone-dot"></span> Monterrey Centro</div>
+            <div class="zone-item"><span class="zone-dot"></span> Valle Oriente</div>
+            <div class="zone-item"><span class="zone-dot"></span> Cumbres (Sectores 1-6)</div>
+            <div class="zone-item"><span class="zone-dot"></span> San Nicolás de los Garza</div>
+            <div class="zone-item"><span class="zone-dot"></span> Guadalupe / Valle Soleado</div>
+            <div class="zone-item"><span class="zone-dot"></span> Apodaca Centro / Huinalá</div>
+            <div class="zone-item"><span class="zone-dot"></span> General Escobedo</div>
+            <div class="zone-item"><span class="zone-dot"></span> Santa Catarina</div>
+            <div class="zone-item"><span class="zone-dot"></span> Contry / Zona Tec</div>
+            <div class="zone-item"><span class="zone-dot"></span> Carretera Nacional</div>
+            <div class="zone-item"><span class="zone-dot"></span> García / Zona Industrial</div>
+          </div>
+        </div>
+
+        <div class="glass-card console-card reveal reveal-d2">
+          <div class="console-header">
+            <div class="console-title" style="font-family:var(--font-display); font-weight:700;">Localizador 360° Brillo MTY</div>
+            <div class="console-status"><span class="console-status-dot"></span>En Línea</div>
+          </div>
+          <div class="console-viewport">
+            <div class="radar-sweep"></div>
+            <div class="radar-target">
+              <div class="radar-pin">📍</div>
+              <div class="radar-label">Zona Metropolitana MTY</div>
+              <div class="radar-coords">Lat: 25.6866° N &middot; Lon: 100.3161° W</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-card reveal">
+        <h2>¿Tu zona no aparece en la lista?</h2>
+        <p>Contáctanos por WhatsApp para validar disponibilidad en zonas periféricas o municipios vecinos.</p>
+        <div class="cta-buttons">
+          <a href="https://wa.me/528182003017?text=Hola%2C%20quiero%20validar%20cobertura%20en%20mi%20zona" class="btn btn-white" target="_blank">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.616l4.528-1.472A11.943 11.943 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.24 0-4.326-.722-6.022-1.952l-.42-.318-2.691.875.893-2.634-.349-.443A9.957 9.957 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg>
+            Validar cobertura
+          </a>
+        </div>
+        <div class="cta-phone">
+          <div class="cta-phone-icon"><svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="#fff"/></svg></div>
+          818 200 3017
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><img class="footer-logo-img" src="assets/logo-brillo.png" alt="360 Brillo MTY"><span class="footer-brand-text">360° BRILLO <span>MTY</span></span></div>
+      <div class="footer-links"><a href="index.html">Inicio</a><a href="servicios.html">Servicios</a><a href="cobertura.html">Cobertura</a><a href="contacto.html">Contacto</a><a href="https://wa.me/528182003017" target="_blank">WhatsApp</a></div>
+      <p>&copy; 2026 360° Brillo MTY &middot; Monterrey &middot; Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/528182003017?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20limpieza%20de%20360%20Brillo" class="wa-fab" target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.612.616l4.528-1.472A11.943 11.943 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.24 0-4.326-.722-6.022-1.952l-.42-.318-2.691.875.893-2.634-.349-.443A9.957 9.957 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg></a>
+
+  <script src="assets/main.js"></script>
+</body>
+</html>
